@@ -28,7 +28,7 @@
           {%- if page.title != "Posts" -%}
           <li><a href="/posts" class="contrast">Posts</a></li>
           {%- endif -%}
-          <li class="page-title"><a href="{{ page.url }}" class="contrast">{{ page.title }}</a></li>
+          <li class="page-title"><a href="{{ page.url }}" class="contrast">{{ page.breadcrumb | default: page.title }}</a></li>
         </ul>
       </nav>
 
